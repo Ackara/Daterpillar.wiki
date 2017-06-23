@@ -1,8 +1,7 @@
 Concepts
 ----------
-* [[Generate Schemas|Generate Schemas]]
+* [[Generate Schemas|Generating Schemas]]
 
 Command Reference
 ------------------
 * [[Compare-Schema]]
-* [[Add-Database]]
